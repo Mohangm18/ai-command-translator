@@ -1,0 +1,7 @@
+Technique,Approach,Accuracy,Speed,Data_Requirements,Complexity,Best_For,Limitations
+Rule-Based Machine Translation (RBMT),Dictionary + Grammar Rules,Low-Medium,Fast,Low,High Development,"Simple, structured text","Rigid, literal translations"
+Statistical Machine Translation (SMT),Probability-based patterns,Medium,Medium,Medium,Medium Development,Phrase-level translation,"Context issues, word order problems"
+Neural Machine Translation (NMT),Deep neural networks,High,Medium-Fast,High,High Development,"Fluent, context-aware translation",Requires large datasets
+Transformer Models,Self-attention mechanism,Very High,Fast,Very High,Very High Development,"Complex, nuanced translation","Computational intensive, expensive"
+"Pre-trained LLMs (GPT, BERT)",Transfer learning,Very High,Variable,Low (fine-tuning),Low Implementation,General-purpose translation,"API dependency, cost"
+Multimodal Translation,Text + Speech + Vision,High,Medium,Very High,Very High Development,Real-time communication,Complex architecture

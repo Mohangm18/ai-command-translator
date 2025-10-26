@@ -1,0 +1,21 @@
+english,spanish,category
+Open the file,Abre el archivo,file_operation
+Close the window,Cierra la ventana,window_operation
+Save the document,Guarda el documento,file_operation
+Print the page,Imprime la página,printing
+Copy this text,Copia este texto,text_operation
+Paste the content,Pega el contenido,text_operation
+Delete this item,Elimina este elemento,editing
+Undo last action,Deshaz la última acción,editing
+Create new folder,Crear nueva carpeta,file_operation
+Search for files,Buscar archivos,search
+Turn on the lights,Enciende las luces,smart_home
+Set alarm for 7 AM,Pon alarma para las 7 AM,time_management
+Play music,Reproduce música,media_control
+Stop the video,Para el video,media_control
+Increase volume,Aumenta el volumen,audio_control
+Decrease brightness,Disminuye el brillo,display_control
+Send the email,Envía el correo,communication
+Make a phone call,Hacer una llamada,communication
+Check the weather,Consulta el clima,information
+Set a reminder,Establece un recordatorio,scheduling

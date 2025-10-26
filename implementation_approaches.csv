@@ -1,0 +1,5 @@
+Approach,Development_Time,Cost,Scalability,Customization
+"API-based (OpenAI, Google)",1-2 weeks,Variable,High,Limited
+Pre-trained Models (Hugging Face),2-4 weeks,Medium,Medium,High
+Custom Training,3-6 months,High,Very High,Very High
+Hybrid Approach,4-8 weeks,Medium-High,High,High

@@ -1,0 +1,102 @@
+[
+  {
+    "english": "Open the file",
+    "spanish": "Abre el archivo",
+    "category": "file_operation"
+  },
+  {
+    "english": "Close the window",
+    "spanish": "Cierra la ventana",
+    "category": "window_operation"
+  },
+  {
+    "english": "Save the document",
+    "spanish": "Guarda el documento",
+    "category": "file_operation"
+  },
+  {
+    "english": "Print the page",
+    "spanish": "Imprime la página",
+    "category": "printing"
+  },
+  {
+    "english": "Copy this text",
+    "spanish": "Copia este texto",
+    "category": "text_operation"
+  },
+  {
+    "english": "Paste the content",
+    "spanish": "Pega el contenido",
+    "category": "text_operation"
+  },
+  {
+    "english": "Delete this item",
+    "spanish": "Elimina este elemento",
+    "category": "editing"
+  },
+  {
+    "english": "Undo last action",
+    "spanish": "Deshaz la última acción",
+    "category": "editing"
+  },
+  {
+    "english": "Create new folder",
+    "spanish": "Crear nueva carpeta",
+    "category": "file_operation"
+  },
+  {
+    "english": "Search for files",
+    "spanish": "Buscar archivos",
+    "category": "search"
+  },
+  {
+    "english": "Turn on the lights",
+    "spanish": "Enciende las luces",
+    "category": "smart_home"
+  },
+  {
+    "english": "Set alarm for 7 AM",
+    "spanish": "Pon alarma para las 7 AM",
+    "category": "time_management"
+  },
+  {
+    "english": "Play music",
+    "spanish": "Reproduce música",
+    "category": "media_control"
+  },
+  {
+    "english": "Stop the video",
+    "spanish": "Para el video",
+    "category": "media_control"
+  },
+  {
+    "english": "Increase volume",
+    "spanish": "Aumenta el volumen",
+    "category": "audio_control"
+  },
+  {
+    "english": "Decrease brightness",
+    "spanish": "Disminuye el brillo",
+    "category": "display_control"
+  },
+  {
+    "english": "Send the email",
+    "spanish": "Envía el correo",
+    "category": "communication"
+  },
+  {
+    "english": "Make a phone call",
+    "spanish": "Hacer una llamada",
+    "category": "communication"
+  },
+  {
+    "english": "Check the weather",
+    "spanish": "Consulta el clima",
+    "category": "information"
+  },
+  {
+    "english": "Set a reminder",
+    "spanish": "Establece un recordatorio",
+    "category": "scheduling"
+  }
+]

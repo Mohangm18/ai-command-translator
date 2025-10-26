@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Command Translator: English ↔ Spanish</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <h1 class="header__title">AI Command Translator: English ↔ Spanish</h1>
+                <p class="header__subtitle">Advanced AI-powered command translation system</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav">
+            <div class="container">
+                <div class="nav__tabs">
+                    <button class="nav__tab nav__tab--active" data-tab="translator">Translator</button>
+                    <button class="nav__tab" data-tab="techniques">Techniques</button>
+                    <button class="nav__tab" data-tab="examples">Examples</button>
+                    <button class="nav__tab" data-tab="about">About</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main">
+            <div class="container">
+                <!-- Translator Tab -->
+                <div class="tab-content tab-content--active" id="translator">
+                    <div class="translator">
+                        <div class="translator__controls">
+                            <div class="form-group">
+                                <label class="form-label">Language Direction</label>
+                                <select class="form-control" id="languageDirection">
+                                    <option value="en-es">English → Spanish</option>
+                                    <option value="es-en">Spanish → English</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Translation Method</label>
+                                <select class="form-control" id="translationMethod">
+                                    <option value="ai-simulation">AI Model Simulation</option>
+                                    <option value="rule-based">Rule-Based Translation</option>
+                                    <option value="pattern-matching">Pattern Matching</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="translator__io">
+                            <div class="translator__input">
+                                <label class="form-label">Input Command</label>
+                                <textarea class="form-control translator__input-text" id="inputText" placeholder="Enter your command here..." rows="4"></textarea>
+                                <div class="translator__input-tools">
+                                    <span class="char-counter" id="charCounter">0 characters</span>
+                                    <button class="btn btn--secondary btn--sm" id="voiceBtn">🎤 Voice Input</button>
+                                </div>
+                            </div>
+
+                            <div class="translator__output">
+                                <label class="form-label">Translation Result</label>
+                                <div class="translator__result" id="translationResult">
+                                    <div class="translator__result-placeholder">Translation will appear here...</div>
+                                </div>
+                                <div class="translator__output-tools hidden" id="outputTools">
+                                    <div class="translator__confidence">
+                                        <span class="form-label">Confidence Score:</span>
+                                        <div class="confidence-bar">
+                                            <div class="confidence-bar__fill" id="confidenceBar"></div>
+                                            <span class="confidence-bar__text" id="confidenceText">0%</span>
+                                        </div>
+                                    </div>
+                                    <div class="translator__actions">
+                                        <button class="btn btn--secondary btn--sm" id="copyBtn">📋 Copy</button>
+                                        <button class="btn btn--secondary btn--sm" id="saveBtn">⭐ Save</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn btn--primary btn--lg translator__translate-btn" id="translateBtn">Translate</button>
+
+                        <div class="translator__history" id="translationHistory">
+                            <h3>Translation History</h3>
+                            <div class="history-list" id="historyList"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Techniques Tab -->
+                <div class="tab-content" id="techniques">
+                    <div class="techniques">
+                        <h2>AI Translation Techniques</h2>
+                        <div class="techniques__chart">
+                            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/345d1832a721e8118fef0edc4275e674/f12667ce-7ecd-431e-b5f3-6cfa180e1045/3c7bc055.png" alt="AI Translation Techniques Comparison" class="chart-image">
+                        </div>
+                        <div class="techniques__grid" id="techniquesGrid"></div>
+                        <div class="techniques__comparison">
+                            <h3>Interactive Comparison Tool</h3>
+                            <div class="comparison-selector">
+                                <select class="form-control" id="technique1">
+                                    <option value="">Select first technique...</option>
+                                </select>
+                                <span class="comparison-vs">VS</span>
+                                <select class="form-control" id="technique2">
+                                    <option value="">Select second technique...</option>
+                                </select>
+                            </div>
+                            <div class="comparison-result" id="comparisonResult"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Examples Tab -->
+                <div class="tab-content" id="examples">
+                    <div class="examples">
+                        <h2>Command Examples by Category</h2>
+                        <div class="examples__filters">
+                            <input type="text" class="form-control" id="exampleSearch" placeholder="Search examples...">
+                            <select class="form-control" id="categoryFilter">
+                                <option value="">All Categories</option>
+                            </select>
+                        </div>
+                        <div class="examples__grid" id="examplesGrid"></div>
+                    </div>
+                </div>
+
+                <!-- About Tab -->
+                <div class="tab-content" id="about">
+                    <div class="about">
+                        <h2>About AI Command Translator</h2>
+                        <div class="about__content">
+                            <section class="about__section">
+                                <h3>Project Overview</h3>
+                                <p>This AI Command Translator demonstrates various artificial intelligence techniques for translating commands between English and Spanish. The application showcases different translation approaches from simple rule-based systems to advanced neural networks.</p>
+                            </section>
+                            
+                            <section class="about__section">
+                                <h3>AI Techniques Implemented</h3>
+                                <ul>
+                                    <li><strong>AI Model Simulation:</strong> Simulates advanced transformer-based models for context-aware translation</li>
+                                    <li><strong>Rule-Based Translation:</strong> Uses predefined linguistic rules and direct mapping</li>
+                                    <li><strong>Pattern Matching:</strong> Employs fuzzy matching algorithms to find similar commands</li>
+                                </ul>
+                            </section>
+
+                            <section class="about__section">
+                                <h3>Implementation Features</h3>
+                                <ul>
+                                    <li>Real-time translation with confidence scoring</li>
+                                    <li>Multiple AI technique comparison</li>
+                                    <li>Fuzzy matching for similar commands</li>
+                                    <li>Interactive examples and categorization</li>
+                                    <li>Translation history and favorites</li>
+                                    <li>Responsive, modern user interface</li>
+                                </ul>
+                            </section>
+
+                            <section class="about__section">
+                                <h3>Future Enhancements</h3>
+                                <ul>
+                                    <li>Integration with real transformer models (GPT, BERT)</li>
+                                    <li>Voice input/output capabilities</li>
+                                    <li>Support for additional languages</li>
+                                    <li>Advanced context understanding</li>
+                                    <li>Machine learning model training interface</li>
+                                    <li>API integration for external services</li>
+                                </ul>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Loading Modal -->
+        <div class="modal hidden" id="loadingModal">
+            <div class="modal__backdrop"></div>
+            <div class="modal__content">
+                <div class="loading-spinner"></div>
+                <p>Processing translation...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
